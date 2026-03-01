@@ -168,3 +168,27 @@ a {
 a:hover {
   text-decoration: none;
 }
+
+@media(min-width: 600px)and(max-witdh: 1024px){ 
+  .container{ 
+    display: flex;
+  }
+}
+
+@media(min-width: 762px)and(max-witdh: 1279px){
+  .container{
+    display: flex;
+  }
+}
+
+@media(min-width: 481px)and(max-width: 768px){
+  .container{
+    display: flex;
+  }
+}
+
+@media(min-width: 0px)and(max-width: 480px){
+  .container{
+    display: flex;
+  }
+}
